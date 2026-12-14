@@ -1,0 +1,9 @@
+// Signed PawnIO modules (LGPL-2.1, https://github.com/namazso/PawnIO.Modules)
+101 RCDATA "res\\modules\\LpcIO.bin"
+102 RCDATA "res\\modules\\AMDFamily17.bin"
+103 RCDATA "res\\modules\\RyzenSMU.bin"
+
+1 24 "res\\app.manifest"
+
+// App icon (from the installed GPDTool), lowest id so Explorer uses it
+1 ICON "res\\app.ico"

@@ -1,0 +1,4 @@
+1 24 "res\\preview.manifest"
+
+// App icon (from the installed GPDTool), lowest id so Explorer uses it
+1 ICON "res\\app.ico"
